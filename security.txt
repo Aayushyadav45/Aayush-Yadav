@@ -1,0 +1,4 @@
+Contact: mailto:aayushyadav2051@gmail.com
+Expires: 2027-12-10T00:00:00.000Z
+Preferred-Languages: en, hi
+Canonical: https://aayushyadav45.github.io/Aayush-Yadav/.well-known/security.txt
