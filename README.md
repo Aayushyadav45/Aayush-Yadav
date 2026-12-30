@@ -1,46 +1,33 @@
-﻿# Aayush-Yadav
-Personal developer portfolio of Aayush Kumar Yadav: cybersecurity & data science learner, aspiring SOC analyst. Single-file site built with HTML, Tailwind CSS and vanilla JavaScript.
-# Aayush Kumar Yadav | Portfolio
+# Aayush Kumar Yadav — Portfolio
 
-A responsive, dark-themed personal portfolio built as a single `index.html` file with Tailwind CSS (CDN) and vanilla JavaScript. No build step and no npm dependencies.
-
-I'm a B.Tech Computer Science student (3rd year) learning cybersecurity and data science, working towards a career as a SOC analyst.
+A responsive personal portfolio built with HTML, local CSS and vanilla JavaScript. The site has zero runtime CDN dependencies and is hardened for static hosting on GitHub Pages.
 
 ## Features
 
-- Dark and light mode toggle, plus a switchable accent colour (remembered between visits)
-- Glassmorphism cards, smooth hover effects and a typed role line in the hero
-- Mobile hamburger menu and scroll-spy navigation with a scroll progress bar
-- Project filter (All, Full-stack, AI, Web, Tools)
-- Achievements section where each certificate opens full-screen on click
-- Contact form with validation, toast messages and send options (email app, Gmail or copy)
-- Fully responsive across mobile, tablet and desktop
+- Dark/light theme and accent-colour controls with validated `localStorage` persistence
+- Smooth GPU-composited motion (scroll progress bar, staggered hero entrance, scroll reveal, ambient glow, smooth mobile menu and Back-to-Top button) with `prefers-reduced-motion` support
+- **Frameworks & Ecosystem** section with a continuous CSS marquee and filterable cards (Web & Mobile, AI & ML, Security & Infra)
+- Filterable Projects section with Problem/Solution highlights and tech stack badges
+- Education timeline plus **Workshops & Training**
+- Accessible certification cards with a validated lightbox image preview for the available certificate, plus Honors & Programs
+- Contact details and a sanitized form that prepares encoded `mailto:` and Gmail compose links
+- Strict Content Security Policy (`script-src 'self'`, `style-src 'self'`), referrer policy, `rel="noopener noreferrer"` on external tabs, and RFC 9116 `.well-known/security.txt`
 
-## Projects featured
+## Repository contents
 
-- **ShelfWise**: library management system (Python, MySQL)
-- **insight-lens-28**: Google Lens-style web app for identifying items from a photo
-- **convertIQ**: private, in-browser file converter ([live demo](https://convert-iq-beta.vercel.app/))
-- **AI Complaint Management System**
-
-## Tech stack
-
-HTML5, Tailwind CSS (CDN), vanilla JavaScript
+- `index.html`: portfolio content, metadata, CSP headers, and structure
+- `css/style.css`: theme variables, smooth animations, marquee, responsive layout, and local utility styles
+- `js/script.js`: XSS-safe rendering and interactions (themes, marquee, filters, scroll reveal, certificate modal, contact form)
+- `assets/`: profile and certificate images
+- `Resume-Aayush.pdf`: latest resume PDF linked from the hero section
+- `.well-known/security.txt`: RFC 9116 vulnerability disclosure contact
 
 ## Run locally
 
-1. Clone the repo or download the ZIP.
-2. Open the folder in VS Code and run `index.html` with the **Live Server** extension, or just open the file in your browser.
-3. An internet connection is needed to load Tailwind and Google Fonts.
+Open the repository folder in VS Code and use Live Server, or open `index.html` in a browser. No build step or external assets are required.
 
-## Customise
+## Update content
 
-- **Certificates:** edit the `CERTS` list near the bottom of `index.html`.
-- **Contact form:** paste a Formspree URL into `FORM_ENDPOINT` to receive messages directly.
-- **Resume button:** keep `Resume-Aayush.pdf` in the same folder as `index.html`.
-
-## Contact
-
-- Email: aayushyadav2051@gmail.com
-- LinkedIn: [aayush-yadav-052098366](https://linkedin.com/in/aayush-yadav-052098366)
-- GitHub: [Aayushyadav45](https://github.com/Aayushyadav45)
+- Edit portfolio sections in `index.html`.
+- Edit frameworks in `FRAMEWORKS` and certificate cards in `CERTIFICATES` inside `js/script.js`. Add an `image` path only when the matching file exists in `assets/certificates/`.
+- Replace `Resume-Aayush.pdf` with the latest resume using the same filename to keep the download link current.

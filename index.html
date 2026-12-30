@@ -1,204 +1,353 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark" data-accent="violet">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Aayush Kumar Yadav | Cybersecurity &amp; Data Science Learner, Aspiring SOC Analyst</title>
-<meta name="description" content="Aayush Kumar Yadav: cybersecurity and data science learner, aspiring SOC analyst. B.Tech CS student who builds full-stack apps with Python and MySQL and studies threat hunting, cloud security and machine learning.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com/3.4.17"></script>
-<link rel='stylesheet' href='css/style.css'>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data: https:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:">
+  <title>Aayush Kumar Yadav | Aspiring SOC Analyst &amp; Full-Stack Developer</title>
+  <meta name="description" content="Aayush Kumar Yadav is a 3rd-year B.Tech Computer Science student focused on SOC analysis, AI and data analytics, and full-stack software development.">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="glow-bg"></div>
-<div id="bar"></div>
+<div class="glow-bg" aria-hidden="true"></div>
+<div id="bar" aria-hidden="true"></div>
 
-<header class="fixed top-0 inset-x-0 z-50" style="padding-top:env(safe-area-inset-top,0px)">
-  <div class="glass max-w-6xl mx-auto mt-3 mx-3 px-4 py-3 flex items-center justify-between" style="margin-inline:max(.75rem,calc((100% - 72rem)/2));border-radius:.9rem">
+<header class="fixed top-0 inset-x-0 z-50 site-header">
+  <div class="glass max-w-6xl mx-auto mt-3 px-4 py-3 flex items-center justify-between site-nav">
     <a href="#home" class="brand font-bold text-lg flex items-center gap-2.5">
       <img src="assets/profile.jpg" alt="Aayush Kumar Yadav" class="profile-avatar">
       <span>Aayush <span class="grad">Yadav</span></span>
     </a>
-    <nav class="nav hidden md:flex gap-6 text-sm mu">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+    <nav class="nav hidden md:flex gap-6 text-sm mu" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#frameworks">Frameworks</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button id="accent" class="btn !p-2 !px-3" aria-label="Change accent colour" title="Change accent">&#9679;</button>
-      <button id="theme" class="btn !p-2 !px-3" aria-label="Toggle light or dark mode" title="Toggle theme">&#9788;</button>
-      <button id="burger" class="btn !p-2 !px-3 md:hidden" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <button id="accent" class="btn btn-compact" type="button" aria-label="Change accent colour" title="Change accent">&#9679;</button>
+      <button id="theme" class="btn btn-compact" type="button" aria-label="Toggle light or dark mode" title="Toggle theme">&#9788;</button>
+      <button id="burger" class="btn btn-compact md:hidden" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
     </div>
   </div>
-  <div id="menu" class="glass hidden md:!hidden mx-3 mt-2 p-4 flex-col gap-3 text-sm" style="border-radius:.9rem">
-    <div class="flex items-center gap-2 pb-2 border-b border-[var(--bd)]">
-      <img src="assets/profile.jpg" alt="Aayush" class="w-6 h-6 rounded-full object-cover border border-[var(--bd)]">
+  <nav id="menu" class="glass menu-panel mx-3 mt-2 p-4 flex-col gap-3 text-sm" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="flex items-center gap-2 pb-2 border-b theme-border">
       <span class="font-semibold text-xs">Aayush Yadav</span>
     </div>
-    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
-  </div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#frameworks">Frameworks</a>
+    <a href="#projects">Projects</a>
+    <a href="#journey">Journey</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
 <main class="max-w-6xl mx-auto px-5">
-
-<section id="home" class="min-h-screen flex flex-col justify-center pt-28 pb-16">
-  <div class="hero-in grid lg:grid-cols-12 gap-10 items-center">
-    <div class="lg:col-span-7">
-      <span class="pill inline-flex items-center gap-2"><span class="pulse w-2 h-2 rounded-full" style="background:var(--a2)"></span>Open to SOC, cybersecurity &amp; data internships</span>
-      <h1 class="mt-6 text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight leading-[1.15] max-w-4xl">Learning to protect systems<br><span class="grad">and make sense of data.</span></h1>
-      <p class="mt-6 text-xl sm:text-2xl font-semibold">Security-minded data explorer <span class="mu font-normal">and</span> <span id="typed" class="grad"></span><span class="caret">|</span></p>
-      <p class="mu mt-4 max-w-2xl text-base sm:text-lg">Hi, I'm Aayush Kumar Yadav, a 3rd-year B.Tech Computer Science student at Chhatrapati Shivaji Institute of Technology, Durg. I'm learning cybersecurity and data science side by side: threat hunting, cloud security and networking on one side, Python, data handling and machine learning on the other. I build full-stack apps with Python and MySQL, so I understand the systems I want to defend and the data they produce.</p>
+  <section id="home" class="min-h-screen flex flex-col justify-center pt-28 pb-16">
+    <div class="hero-in max-w-4xl hero-stagger">
+      <span class="pill inline-flex items-center gap-2"><span class="pulse w-2 h-2 rounded-full status-dot"></span>Open to SOC, cybersecurity &amp; data internships</span>
+      <h1 class="mt-6 text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight tight-leading max-w-4xl">Defend systems,<br><span class="grad">make sense of data.</span></h1>
+      <p class="role-positioning mt-6 text-xl sm:text-2xl font-semibold">Aspiring SOC Analyst <span class="mu font-normal">|</span> AI &amp; Data Analytics <span class="mu font-normal">|</span> Full-Stack Web &amp; Software Developer</p>
+      <p class="mu mt-4 max-w-2xl text-base sm:text-lg">Hi, I'm Aayush Kumar Yadav, a 3rd-year B.Tech Computer Science and Engineering student (6th Semester) at Chhatrapati Shivaji Institute of Technology (CSIT), Durg, Chhattisgarh. I combine defensive cybersecurity—including SOC analysis, threat hunting, digital forensics and application security—with AI/ML data modeling and full-stack software development.</p>
       <div class="mt-8 flex flex-wrap gap-3">
         <a href="#projects" class="btn btn-p">View work</a>
         <a href="#contact" class="btn glass">Contact me</a>
-        <a href="Resume-Aayush.pdf" download class="btn glass">Download resume</a>
+        <a href="Resume-Aayush.pdf" download="Aayush-Kumar-Yadav-Resume.pdf" class="btn glass">Download Resume</a>
       </div>
-      <div class="glass mt-8 p-4 max-w-md"><div class="flex justify-between gap-3 text-sm flex-wrap"><span class="font-semibold">B.Tech Computer Science</span><span class="mu">3rd year, semester 5 of 8</span></div><div class="mt-3 grid grid-cols-8 gap-1" role="img" aria-label="Semester 5 of 8 completed or in progress"><span style="height:.35rem;border-radius:99px;background:var(--a)"></span><span style="height:.35rem;border-radius:99px;background:var(--a)"></span><span style="height:.35rem;border-radius:99px;background:var(--a)"></span><span style="height:.35rem;border-radius:99px;background:var(--a)"></span><span style="height:.35rem;border-radius:99px;background:var(--a)"></span><span style="height:.35rem;border-radius:99px;background:var(--bd)"></span><span style="height:.35rem;border-radius:99px;background:var(--bd)"></span><span style="height:.35rem;border-radius:99px;background:var(--bd)"></span></div><div class="text-xs mu mt-2">Chhatrapati Shivaji Institute of Technology, Durg</div></div>
-      <div class="mt-8 flex gap-5 text-sm mu">
-        <a class="hover:text-[var(--a)]" href="https://github.com/Aayushyadav45" target="_blank" rel="noopener">GitHub</a>
-        <a class="hover:text-[var(--a)]" href="https://linkedin.com/in/aayush-yadav-052098366" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="hover:text-[var(--a)]" href="mailto:aayushyadav2051@gmail.com">Email</a>
-      </div>
-    </div>
-    <div class="lg:col-span-5 flex justify-center lg:justify-end">
-      <div class="profile-card">
-        <div class="profile-glow"></div>
-        <div class="glass relative p-3 sm:p-4 rounded-3xl overflow-hidden border border-[var(--bd)] max-w-xs sm:max-w-sm">
-          <img src="assets/profile.jpg" alt="Aayush Kumar Yadav" class="w-64 sm:w-72 md:w-80 aspect-square object-cover rounded-2xl shadow-xl transition duration-500 hover:scale-[1.02]">
-          <div class="mt-3 p-2.5 px-3.5 flex items-center justify-between text-xs rounded-xl bg-[var(--card)] border border-[var(--bd)]">
-            <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full" style="background:var(--a2)"></span>
-              <span class="font-medium">Aayush Kumar Yadav</span>
-            </div>
-            <span class="mu font-mono text-[11px]">SOC &bull; Data</span>
-          </div>
+      <div class="mt-8">
+        <h2 class="find-me-title">Find me at</h2>
+        <div class="mt-3 flex flex-wrap gap-3 text-sm mu">
+          <a class="pill link-hover" href="https://aayushyadav45.github.io/Aayush-Yadav" target="_blank" rel="noopener noreferrer">Portfolio</a>
+          <a class="pill link-hover" href="https://github.com/Aayushyadav45" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="pill link-hover" href="https://www.linkedin.com/in/aayush-yadav-052098366/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="pill link-hover" href="https://codolio.com/profile/Aayush_yadav18/devStats/github" target="_blank" rel="noopener noreferrer">Codolio</a>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="about" class="py-20">
-  <h2 class="text-3xl sm:text-4xl font-bold mb-2">About</h2>
-  <p class="mu mb-8 max-w-2xl">The intersection: using machine learning to predict, detect, and neutralize system anomalies.</p>
-  <div class="grid md:grid-cols-3 gap-5">
-    <div class="glass p-6 md:col-span-2">
-      <p class="font-semibold text-lg leading-snug border-l-2 pl-4 mb-5" style="border-color:var(--a)">Obsessed with uncovering the story data tells and locking down the doors it exposes.</p>
-      <p class="mu leading-relaxed">I'm a cybersecurity and data science learner working towards a career as a SOC analyst, and I enjoy building complete products. My foundation is full-stack web development and database engineering with Python and MySQL, and I like turning that into tools people can use: a library system, an image search app, a privacy-first file converter and an AI complaint management system.</p>
-      <p class="mu leading-relaxed mt-4">Right now I'm building towards the SOC analyst role by studying threat hunting, cloud security and defensive system architecture, so the software I write is secure and resilient by design, not as an afterthought. Alongside that, I'm learning data science, from Python data handling to machine learning, because modern security work runs on data.</p>
+  <section id="about" class="py-20 reveal">
+    <h2 class="text-3xl sm:text-4xl font-bold mb-2">About</h2>
+    <p class="mu mb-8 max-w-2xl">Bringing defensive security, intelligent data analysis and usable software together.</p>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="glass p-6 md:col-span-2 reveal">
+        <p class="font-semibold text-lg leading-snug border-l-2 pl-4 mb-5 accent-border">I build with a defender's mindset and use data and software to solve practical problems.</p>
+        <p class="mu leading-relaxed">As an aspiring SOC analyst, I am developing skills in SOC analysis, threat hunting, threat detection, digital forensics and application security. I am interested in how defensive teams investigate signals, understand incidents and make systems more resilient.</p>
+        <p class="mu leading-relaxed mt-4">I complement that security focus with AI/ML data modeling and interpretation, and full-stack web and software development. Building across the stack—from data workflows and APIs to interfaces and databases—helps me create useful tools while considering security throughout development.</p>
+      </div>
+      <div class="glass p-6 space-y-4 text-sm reveal">
+        <div><div class="mu">Focus</div><div class="font-semibold">SOC analysis, AI &amp; data analytics, full-stack development</div></div>
+        <div><div class="mu">Strengths</div><div class="font-semibold">Threat hunting, data modeling, application development</div></div>
+        <div><div class="mu">Currently</div><div class="font-semibold">3rd-year B.Tech CSE student, 6th Semester</div></div>
+        <div><div class="mu">Institute</div><div class="font-semibold">CSIT, Durg, Chhattisgarh</div></div>
+      </div>
     </div>
-    <div class="glass p-6 space-y-4 text-sm">
-      <div><div class="mu">Focus</div><div class="font-semibold">Cybersecurity &amp; data science learner</div></div>
-      <div><div class="mu">Strengths</div><div class="font-semibold">Database design, problem solving, modular code</div></div>
-      <div><div class="mu">Learning now</div><div class="font-semibold">Threat hunting, cloud security, data science</div></div>
-      <div><div class="mu">Currently</div><div class="font-semibold">3rd year B.Tech student (semester 5)</div></div>
-      <div><div class="mu">Based in</div><div class="font-semibold">Durg, Chhattisgarh, India</div></div>
+  </section>
+
+  <section id="skills" class="py-20 reveal">
+    <h2 class="text-3xl sm:text-4xl font-bold mb-2">Skills</h2>
+    <p class="mu mb-8 max-w-2xl">Core capabilities synchronized with my latest resume across security, AI/data, and full-stack engineering.</p>
+    <div class="grid sm:grid-cols-2 gap-5">
+      <div class="glass p-6 reveal">
+        <h3 class="font-semibold mb-3">Programming Languages</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="pill">Python</span>
+          <span class="pill">Java</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">PHP</span>
+          <span class="pill">Dart</span>
+          <span class="pill">SQL</span>
+          <span class="pill">HTML</span>
+        </div>
+      </div>
+      <div class="glass p-6 reveal">
+        <h3 class="font-semibold mb-3">Cybersecurity &amp; Networking</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="pill">SOC Fundamentals</span>
+          <span class="pill">Threat Hunting</span>
+          <span class="pill">Threat Detection</span>
+          <span class="pill">Anti-Phishing</span>
+          <span class="pill">Application Security</span>
+          <span class="pill">Cloud Security</span>
+          <span class="pill">Digital Forensics</span>
+          <span class="pill">Kali Linux</span>
+          <span class="pill">Cisco Packet Tracer</span>
+          <span class="pill">Computer Networking</span>
+          <span class="pill">Operating Systems</span>
+          <span class="pill">Defensive System Architecture</span>
+        </div>
+      </div>
+      <div class="glass p-6 reveal">
+        <h3 class="font-semibold mb-3">AI &amp; Data Analysis</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="pill">PyTorch</span>
+          <span class="pill">TensorFlow</span>
+          <span class="pill">Keras (MobileNet)</span>
+          <span class="pill">Machine Learning</span>
+          <span class="pill">Looker ML</span>
+          <span class="pill">Data Modeling</span>
+          <span class="pill">Data Interpretation</span>
+          <span class="pill">Report Writing</span>
+          <span class="pill">Python Data Handling</span>
+          <span class="pill">Smart Business Assistants</span>
+          <span class="pill">Gemini API</span>
+          <span class="pill">Generative AI</span>
+        </div>
+      </div>
+      <div class="glass p-6 reveal">
+        <h3 class="font-semibold mb-3">Web, App &amp; Database</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="pill">React.js</span>
+          <span class="pill">Next.js</span>
+          <span class="pill">Django</span>
+          <span class="pill">Spring Boot</span>
+          <span class="pill">FastAPI</span>
+          <span class="pill">Flutter</span>
+          <span class="pill">HTML5/CSS3</span>
+          <span class="pill">Front-End Development &amp; Design</span>
+          <span class="pill">REST APIs</span>
+          <span class="pill">MySQL (Schema Design &amp; Query Optimization)</span>
+          <span class="pill">Git/GitHub</span>
+          <span class="pill">Vercel</span>
+          <span class="pill">Problem Solving</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="frameworks" class="py-20 reveal">
+    <h2 class="text-3xl sm:text-4xl font-bold mb-2">Frameworks &amp; Ecosystem</h2>
+    <p class="mu mb-8 max-w-2xl">Frameworks, libraries, and platforms I use across web, mobile, AI/ML, and security workflows.</p>
+
+    <div class="marquee mb-8" aria-label="Frameworks and platforms overview">
+      <div class="marquee-track" id="framework-marquee"></div>
+    </div>
+
+    <div class="flex flex-wrap gap-2 mb-6" id="framework-filters" role="group" aria-label="Filter frameworks">
+      <button class="btn fw-filter on btn-filter" type="button" data-fw="all" aria-pressed="true">All Frameworks</button>
+      <button class="btn fw-filter btn-filter" type="button" data-fw="web" aria-pressed="false">Web &amp; Mobile</button>
+      <button class="btn fw-filter btn-filter" type="button" data-fw="ai" aria-pressed="false">AI &amp; ML</button>
+      <button class="btn fw-filter btn-filter" type="button" data-fw="security" aria-pressed="false">Security &amp; Infra</button>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4" id="frameworks-grid" aria-live="polite"></div>
+  </section>
+
+  <section id="projects" class="py-20 reveal">
+    <h2 class="text-3xl sm:text-4xl font-bold mb-6">Projects</h2>
+    <div class="flex flex-wrap gap-2 mb-8" id="filters" role="group" aria-label="Filter projects">
+      <button class="btn filter on btn-filter" type="button" data-f="all" aria-pressed="true">All</button>
+      <button class="btn filter btn-filter" type="button" data-f="ai" aria-pressed="false">AI &amp; Data</button>
+      <button class="btn filter btn-filter" type="button" data-f="tools" aria-pressed="false">Cybersecurity/Tools</button>
+      <button class="btn filter btn-filter" type="button" data-f="fullstack" aria-pressed="false">Full-Stack</button>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5" id="project-list">
+      <article class="glass proj p-6 flex flex-col reveal" data-c="ai fullstack">
+        <span class="proj-index font-mono text-xs accent-text">01</span>
+        <h3 class="text-xl font-bold mt-1">Smart Crop Disease Detection System (SIH Prototype)</h3>
+        <p class="mu text-sm mt-1">Plant leaf disease classification for early crop care</p>
+        <p class="mt-3 text-sm mu"><b class="primary-text">Problem:</b> Plant diseases can be difficult to identify early from leaf symptoms. <b class="primary-text">Solution:</b> classify leaf images with a trained model through a mobile-friendly inference workflow.</p>
+        <p class="mt-3 text-sm mu flex-1">Trained on the PlantVillage dataset, served via a FastAPI inference backend and integrated with Firebase authentication in a cross-platform Flutter app.</p>
+        <div class="flex flex-wrap gap-2 mt-4"><span class="pill">Python</span><span class="pill">TensorFlow/Keras (MobileNet)</span><span class="pill">FastAPI</span><span class="pill">Flutter</span><span class="pill">Firebase</span></div>
+      </article>
+      <article class="glass proj p-6 flex flex-col reveal" data-c="ai fullstack">
+        <span class="proj-index font-mono text-xs accent-text">02</span>
+        <h3 class="text-xl font-bold mt-1">AI Complaint Management System ("Complaint AI")</h3>
+        <p class="mu text-sm mt-1">AI-assisted civic grievance portal</p>
+        <p class="mt-3 text-sm mu"><b class="primary-text">Problem:</b> Civic grievances can be difficult to categorize, prioritize and track consistently. <b class="primary-text">Solution:</b> provide a structured portal that uses AI to help process complaints.</p>
+        <p class="mt-3 text-sm mu flex-1">Uses Gemini API to categorize, score and prioritize complaints, with normalized MySQL schemas and RESTful API workflows.</p>
+        <div class="flex flex-wrap gap-2 mt-4"><span class="pill">Python</span><span class="pill">React.js</span><span class="pill">Spring Boot</span><span class="pill">MySQL</span><span class="pill">Gemini API</span></div>
+      </article>
+      <article class="glass proj p-6 flex flex-col reveal" data-c="tools fullstack">
+        <span class="proj-index font-mono text-xs accent-text">03</span>
+        <h3 class="text-xl font-bold mt-1">convertIQ — Privacy-First File Conversion Web App</h3>
+        <p class="mu text-sm mt-1">Live browser-based file utility</p>
+        <p class="mt-3 text-sm mu"><b class="primary-text">Problem:</b> File conversion often requires separate tools and sharing files with third-party services. <b class="primary-text">Solution:</b> convert documents and images locally in one browser-based utility.</p>
+        <p class="mt-3 text-sm mu flex-1">Supports PDF-to-PNG and PNG-to-PDF conversion, plus JPEG, PNG, WEBP, AVIF, BMP and SVG image conversion. Processing runs 100% in the browser so files stay private.</p>
+        <div class="flex flex-wrap gap-2 mt-4"><span class="pill">JavaScript</span><span class="pill">HTML5/CSS3</span><span class="pill">Client-Side Processing</span><span class="pill">Vercel</span></div>
+        <div class="flex gap-4 mt-4 text-sm"><a class="font-semibold accent-text link-arrow" href="https://convert-iq-beta.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo &rarr;</a></div>
+      </article>
+      <article class="glass proj p-6 flex flex-col reveal" data-c="ai">
+        <span class="proj-index font-mono text-xs accent-text">04</span>
+        <h3 class="text-xl font-bold mt-1">insight-lens-28 — Visual Item Identification Web App</h3>
+        <p class="mu text-sm mt-1">Google Lens-style visual identification</p>
+        <p class="mt-3 text-sm mu"><b class="primary-text">Problem:</b> Identifying an unfamiliar object and finding reliable context requires multiple searches. <b class="primary-text">Solution:</b> upload an image to identify an item and gather useful context in one place.</p>
+        <p class="mt-3 text-sm mu flex-1">Identifies objects from uploaded photos and aggregates contextual information from the web.</p>
+        <div class="flex flex-wrap gap-2 mt-4"><span class="pill">Python</span><span class="pill">Web Application</span><span class="pill">Image Recognition</span></div>
+      </article>
+      <article class="glass proj p-6 flex flex-col reveal" data-c="fullstack">
+        <span class="proj-index font-mono text-xs accent-text">05</span>
+        <h3 class="text-xl font-bold mt-1">ShelfWise — Intelligent Library Management System</h3>
+        <p class="mu text-sm mt-1">Centralized library automation</p>
+        <p class="mt-3 text-sm mu"><b class="primary-text">Problem:</b> Catalogs, member records and circulation workflows need coordinated tracking. <b class="primary-text">Solution:</b> centralize library operations and make availability easy to track.</p>
+        <p class="mt-3 text-sm mu flex-1">Manages book catalogs, member records, issue/return workflows and real-time availability tracking.</p>
+        <div class="flex flex-wrap gap-2 mt-4"><span class="pill">Python</span><span class="pill">MySQL</span><span class="pill">Full-Stack Web</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="journey" class="py-20 reveal">
+    <h2 class="text-3xl sm:text-4xl font-bold mb-2">Journey</h2>
+    <p class="mu mb-8">Education, activities, and workshops.</p>
+    <div class="tl ml-2 space-y-6">
+      <div class="relative pl-7 reveal"><span class="dot absolute timeline-dot-offset top-6"></span><div class="glass p-5"><div class="text-xs mu">Sep 2024 – Expected 2028</div><h3 class="font-semibold">Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</h3><p class="text-sm mu">Chhatrapati Shivaji Institute of Technology (CSIT), Durg, CG</p><p class="text-sm mu mt-2">CGPA: 7.4 / 10.0</p><p class="text-sm mu mt-2">Activities: Cricket, Chess</p></div></div>
+      <div class="relative pl-7 reveal"><span class="dot absolute timeline-dot-offset top-6"></span><div class="glass p-5"><div class="text-xs mu">2021 – 2024</div><h3 class="font-semibold">Senior Secondary (Class XII) &amp; Secondary (Class X)</h3><p class="text-sm mu">Nirmala English Medium Senior Secondary School, Dalli Rajhara, CG</p><p class="text-sm mu mt-2">Score: 73.8%</p><p class="text-sm mu mt-2">Activities: Volleyball, Cricket, Kho-Kho</p></div></div>
+    </div>
+
+    <div class="mt-10 reveal">
+      <h3 class="text-xl font-bold mb-4">Workshops &amp; Training</h3>
+      <div class="grid md:grid-cols-3 gap-5">
+        <article class="glass p-5"><h4 class="font-semibold">ReactNext Workshop</h4><p class="text-sm mu mt-2">Hands-on workshop covering modern front-end development with React and Next.js.</p></article>
+        <article class="glass p-5"><h4 class="font-semibold">Flutter Workshop</h4><p class="text-sm mu mt-2">Practical training in building cross-platform applications using Flutter and Dart.</p></article>
+        <article class="glass p-5"><h4 class="font-semibold">Campus to Corporate</h4><p class="text-sm mu mt-2">Career-readiness program focused on industry expectations and professional skills.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements" class="py-20 reveal">
+    <h2 class="text-3xl sm:text-4xl font-bold mb-2">Certifications &amp; Honors</h2>
+    <p class="mu mb-8">Certificates highlight the skills built. Select the available image preview to enlarge it.</p>
+    <div id="certs" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5" aria-live="polite"></div>
+    <div class="mt-10 reveal">
+      <h3 class="text-xl font-bold mb-4">Honors &amp; Programs</h3>
+      <div class="grid md:grid-cols-2 gap-5">
+        <article class="glass p-5"><h4 class="font-semibold">3rd Place – Mid-Hackathon Tech Quiz</h4><p class="text-sm mu mt-2">INNOVATHON (Dept. of IT, BIT Durg &amp; CSFIT)</p></article>
+        <article class="glass p-5"><h4 class="font-semibold">AI Skills House Program (Phase I)</h4><p class="text-sm mu mt-2">IICT, Ministry of Information &amp; Broadcasting, Google &amp; YouTube</p></article>
+      </div>
+    </div>
+  </section>
+
+  <div id="lb" class="fixed inset-0 z-modal items-center justify-center p-4 lightbox" role="dialog" aria-modal="true" aria-labelledby="lbtitle" aria-hidden="true">
+    <div class="lightbox-content">
+      <button id="lbclose" class="btn lightbox-close" type="button" aria-label="Close certificate preview">Close</button>
+      <h2 id="lbtitle" class="visually-hidden">Certificate preview</h2>
+      <img id="lbimg" alt="" class="max-h-full max-w-full rounded-xl">
     </div>
   </div>
-</section>
 
-<section id="skills" class="py-20">
-  <h2 class="text-3xl sm:text-4xl font-bold mb-8">Skills</h2>
-  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-    <div class="glass p-6"><h3 class="font-semibold mb-3">Languages</h3><div class="flex flex-wrap gap-2"><span class="pill">Python</span><span class="pill">Java</span><span class="pill">PHP</span><span class="pill">Dart</span></div></div>
-    <div class="glass p-6"><h3 class="font-semibold mb-3">Web &amp; app development</h3><div class="flex flex-wrap gap-2"><span class="pill">Web development</span><span class="pill">Flutter</span><span class="pill">React &amp; Next.js (workshop)</span></div></div>
-    <div class="glass p-6"><h3 class="font-semibold mb-3">Databases</h3><div class="flex flex-wrap gap-2"><span class="pill">MySQL</span><span class="pill">Schema design</span><span class="pill">Queries</span><span class="pill">Data management</span></div></div>
-    <div class="glass p-6"><h3 class="font-semibold mb-3">Libraries</h3><div class="flex flex-wrap gap-2"><span class="pill">Python libraries</span><span class="pill">Data handling</span><span class="pill">Data science (learning)</span><span class="pill">Machine learning</span><span class="pill">Application development</span></div></div>
-    <div class="glass p-6"><h3 class="font-semibold mb-3">Security focus</h3><div class="flex flex-wrap gap-2"><span class="pill">SOC analysis (learning)</span><span class="pill">Threat hunting</span><span class="pill">Cloud security</span><span class="pill">Defensive system architecture</span><span class="pill">Networking (Packet Tracer)</span></div></div>
-    <div class="glass p-6"><h3 class="font-semibold mb-3">Core competencies</h3><div class="flex flex-wrap gap-2"><span class="pill">Full-stack development</span><span class="pill">Database engineering</span><span class="pill">Problem solving</span><span class="pill">AI &amp; machine learning</span></div></div>
-  </div>
-</section>
-
-<section id="projects" class="py-20">
-  <h2 class="text-3xl sm:text-4xl font-bold mb-6">Projects</h2>
-  <div class="flex flex-wrap gap-2 mb-8" id="filters">
-    <button class="btn filter on !py-2" data-f="all">All</button>
-    <button class="btn filter !py-2" data-f="fullstack">Full-stack</button>
-    <button class="btn filter !py-2" data-f="ai">AI</button>
-    <button class="btn filter !py-2" data-f="web">Web</button>
-    <button class="btn filter !py-2" data-f="tools">Tools</button>
-  </div>
-  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-    <article class="glass proj p-6 flex flex-col" data-c="fullstack">
-      <h3 class="text-xl font-bold">ShelfWise</h3>
-      <p class="mu text-sm">Intelligent library management system</p>
-      <p class="mt-3 text-sm mu"><b class="text-[var(--tx)]">Problem:</b> Books, members and lending records were scattered. <b class="text-[var(--tx)]">Solution:</b> one system that manages all three.</p>
-      <ul class="mt-3 text-sm mu list-disc pl-5 space-y-1 flex-1"><li>MySQL schema and queries for search, issue, return and availability tracking</li><li>Reusable modules that keep the app easy to extend</li></ul>
-      <div class="flex flex-wrap gap-2 mt-4"><span class="pill">Python</span><span class="pill">MySQL</span></div>
-      <div class="flex gap-4 mt-4 text-sm"><a class="hover:text-[var(--a)]" href="https://github.com/Aayushyadav45" target="_blank" rel="noopener">GitHub</a><a class="mu" href="#contact">Demo: on request</a></div>
-    </article>
-    <article class="glass proj p-6 flex flex-col" data-c="web">
-      <h3 class="text-xl font-bold">insight-lens-28</h3>
-      <p class="mu text-sm">Google Lens-style web app</p>
-      <p class="mt-3 text-sm mu"><b class="text-[var(--tx)]">Problem:</b> Identifying an unknown item takes several manual searches. <b class="text-[var(--tx)]">Solution:</b> upload a photo and get answers in one place.</p>
-      <ul class="mt-3 text-sm mu list-disc pl-5 space-y-1 flex-1"><li>Identifies items from an uploaded photo</li><li>Shows detailed info in the web interface</li><li>Pulls extra data from the internet for fuller context</li></ul>
-      <div class="flex flex-wrap gap-2 mt-4"><span class="pill">Web application</span><span class="pill">Image search</span></div>
-      <div class="flex gap-4 mt-4 text-sm"><a class="hover:text-[var(--a)]" href="https://github.com/Aayushyadav45" target="_blank" rel="noopener">GitHub</a><a class="mu" href="#contact">Demo: on request</a></div>
-    </article>
-    <article class="glass proj p-6 flex flex-col" data-c="tools web">
-      <h3 class="text-xl font-bold">convertIQ</h3>
-      <p class="mu text-sm">File conversion app</p>
-      <p class="mt-3 text-sm mu"><b class="text-[var(--tx)]">Problem:</b> Different formats need different converter tools. <b class="text-[var(--tx)]">Solution:</b> one app for documents and images.</p>
-      <ul class="mt-3 text-sm mu list-disc pl-5 space-y-1 flex-1"><li>Converts PDF to PNG, PNG to PDF and images across JPEG, PNG, WEBP, AVIF, BMP and SVG</li><li>Quality and dimension controls; conversion runs in the browser, so files stay private</li><li>Deployed and live on Vercel</li></ul>
-      <div class="flex flex-wrap gap-2 mt-4"><span class="pill">File conversion</span><span class="pill">PDF</span><span class="pill">PNG</span><span class="pill">WEBP</span><span class="pill">AVIF</span><span class="pill">Vercel</span></div>
-      <div class="flex gap-4 mt-4 text-sm"><a class="font-semibold text-[var(--a)]" href="https://convert-iq-beta.vercel.app/" target="_blank" rel="noopener">Live demo</a><a class="hover:text-[var(--a)]" href="https://github.com/Aayushyadav45" target="_blank" rel="noopener">GitHub</a></div>
-    </article>
-    <article class="glass proj p-6 flex flex-col" data-c="ai fullstack">
-      <h3 class="text-xl font-bold">AI Complaint Management System</h3>
-      <p class="mu text-sm">AI-assisted complaint handling</p>
-      <p class="mt-3 text-sm mu"><b class="text-[var(--tx)]">Problem:</b> Complaints are hard to log, track and prioritise. <b class="text-[var(--tx)]">Solution:</b> one system that manages complaints with AI support.</p>
-      <ul class="mt-3 text-sm mu list-disc pl-5 space-y-1 flex-1"><li>Submit and track complaints in one place</li><li>Uses AI to help handle and organise complaints</li></ul>
-      <div class="flex flex-wrap gap-2 mt-4"><span class="pill">AI</span><span class="pill">Complaint management</span></div>
-      <div class="flex gap-4 mt-4 text-sm"><a class="hover:text-[var(--a)]" href="https://github.com/Aayushyadav45" target="_blank" rel="noopener">GitHub</a><a class="mu" href="#contact">Demo: on request</a></div>
-    </article>
-  </div>
-</section>
-
-<section id="journey" class="py-20">
-  <h2 class="text-3xl sm:text-4xl font-bold mb-2">Journey</h2>
-  <p class="mu mb-8">My education so far.</p>
-  <div class="tl ml-2 space-y-6">
-    <div class="relative pl-7"><span class="dot absolute -left-[6px] top-6"></span><div class="glass p-5"><div class="text-xs mu">2024 to present</div><h3 class="font-semibold">B.Tech in Computer Science, 3rd year (5th semester)</h3><p class="text-sm mu">Chhatrapati Shivaji Institute of Technology, Durg, CG</p></div></div>
-    
-    
-    
-    <div class="relative pl-7"><span class="dot absolute -left-[6px] top-6"></span><div class="glass p-5"><div class="text-xs mu">Completed 2024</div><h3 class="font-semibold">Class 12 (Senior Secondary)</h3><p class="text-sm mu">Nirmala English Medium Sr. Sec. School, Dalli Rajhara</p></div></div>
-    <div class="relative pl-7"><span class="dot absolute -left-[6px] top-6"></span><div class="glass p-5"><div class="text-xs mu">Completed 2022</div><h3 class="font-semibold">Class 10 (Secondary)</h3><p class="text-sm mu">Nirmala English Medium Sr. Sec. School, Dalli Rajhara</p></div></div>
-  </div>
-</section>
-
-<section id="achievements" class="py-20">
-  <h2 class="text-3xl sm:text-4xl font-bold mb-2">Achievements</h2>
-  <p class="mu mb-8">Workshops and programs I've completed. Select a certificate to open it.</p>
-  <div id="certs" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
-</section>
-<div id="lb" class="hidden fixed inset-0 z-[80] items-center justify-center p-4" style="background:rgba(0,0,0,.85)" role="dialog" aria-label="Certificate preview"><img id="lbimg" alt="" class="max-h-full max-w-full rounded-xl"></div>
-
-<section id="contact" class="py-20">
-  <h2 class="text-3xl sm:text-4xl font-bold mb-8">Contact</h2>
-  <div class="grid md:grid-cols-2 gap-5">
-    <div class="glass p-6 space-y-4">
-      <p class="mu">Looking for an intern or a collaborator on a security, data or full-stack project? Send me a message.</p>
-      <div class="flex items-center gap-3 flex-wrap"><a class="font-semibold hover:text-[var(--a)]" href="mailto:aayushyadav2051@gmail.com">aayushyadav2051@gmail.com</a><button id="copy" class="pill copy">Copy email</button></div>
-     <!-- <a class="block mu hover:text-[var(--a)]" href="tel:+916266007289">+91 6266007289</a>-->
-      <div class="flex gap-3 pt-2"><a class="pill" href="https://github.com/Aayushyadav45" target="_blank" rel="noopener">GitHub</a><a class="pill" href="https://linkedin.com/in/aayush-yadav-052098366" target="_blank" rel="noopener">LinkedIn</a></div>
+  <section id="contact" class="py-20 reveal">
+    <h2 class="text-3xl sm:text-4xl font-bold mb-8">Contact</h2>
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="glass p-6 space-y-4 reveal">
+        <p class="mu">Looking for an intern or a collaborator on a security, data or full-stack project? Send me a message.</p>
+        <div class="flex items-center gap-3 flex-wrap"><a class="font-semibold link-hover email-link" href="#" aria-label="Email Aayush"></a><button id="copy" class="pill copy" type="button">Copy email</button></div>
+        <a class="block mu link-hover" href="tel:+916266007289">+91 6266007289</a>
+        <div class="pt-2">
+          <div class="find-me-title mb-2">Find me</div>
+          <div class="flex flex-wrap gap-3">
+            <a class="pill" href="https://aayushyadav45.github.io/Aayush-Yadav" target="_blank" rel="noopener noreferrer">Portfolio</a>
+            <a class="pill" href="https://github.com/Aayushyadav45" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="pill" href="https://www.linkedin.com/in/aayush-yadav-052098366/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="pill" href="https://codolio.com/profile/Aayush_yadav18/devStats/github" target="_blank" rel="noopener noreferrer">Codolio</a>
+          </div>
+        </div>
+      </div>
+      <div class="glass p-6 reveal">
+        <form id="cf" class="space-y-3" novalidate>
+          <label class="visually-hidden" for="n">Your name</label>
+          <input id="n" name="name" placeholder="Your name" aria-label="Your name" autocomplete="name" maxlength="100" required>
+          <label class="visually-hidden" for="e">Your email</label>
+          <input id="e" name="email" type="email" placeholder="Your email" aria-label="Your email" autocomplete="email" maxlength="254" required>
+          <label class="visually-hidden" for="m">Message</label>
+          <textarea id="m" name="message" rows="4" placeholder="How can I help?" aria-label="Message" maxlength="2000" required></textarea>
+          <button id="send" class="btn btn-p w-full justify-center" type="submit">Send message</button>
+          <div id="sendopts" class="hidden flex flex-wrap gap-2 pt-1 text-sm"><a id="mailto" class="pill" href="#">Open email app</a><a id="gmail" class="pill" href="#" target="_blank" rel="noopener noreferrer">Open Gmail</a><button id="copymsg" class="pill" type="button">Copy message</button></div>
+        </form>
+      </div>
     </div>
-    <div class="glass p-6">
-      <div id="cf" class="space-y-3">
-        <input id="n" placeholder="Your name" aria-label="Your name" autocomplete="name">
-        <input id="e" type="email" placeholder="Your email" aria-label="Your email" autocomplete="email">
-        <textarea id="m" rows="4" placeholder="How can I help?" aria-label="Message"></textarea>
-        <button id="send" class="btn btn-p w-full justify-center">Send message</button>
-        <div id="sendopts" class="hidden flex flex-wrap gap-2 pt-1 text-sm"><a id="mailto" class="pill" href="#">Open email app</a><a id="gmail" class="pill" href="#" target="_blank" rel="noopener">Open Gmail</a><button id="copymsg" class="pill" type="button">Copy message</button></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="max-w-6xl mx-auto px-5 py-12">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand font-bold text-lg inline-flex items-center gap-2.5">
+          <span>Aayush <span class="grad">Yadav</span></span>
+        </a>
+        <p class="mu text-sm mt-3 max-w-md leading-relaxed">Aspiring SOC Analyst, AI &amp; Data Analytics enthusiast, and Full-Stack Developer pursuing B.Tech CSE (6th Semester) at CSIT, Durg.</p>
+        <span class="pill inline-flex items-center gap-2 mt-4"><span class="pulse w-2 h-2 rounded-full status-dot"></span>Open to internships &amp; collaborations</span>
+      </div>
+      <div>
+        <h2 class="footer-heading">Explore</h2>
+        <ul class="footer-links text-sm mu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#frameworks">Frameworks</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-heading">Find me</h2>
+        <ul class="footer-links text-sm mu">
+          <li><a href="https://aayushyadav45.github.io/Aayush-Yadav" target="_blank" rel="noopener noreferrer">Portfolio</a></li>
+          <li><a href="https://github.com/Aayushyadav45" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/aayush-yadav-052098366/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://codolio.com/profile/Aayush_yadav18/devStats/github" target="_blank" rel="noopener noreferrer">Codolio</a></li>
+          <li><a href="Resume-Aayush.pdf" download="Aayush-Kumar-Yadav-Resume.pdf">Download Resume</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-xs mu">
+      <p>&copy; <span id="yr"></span> Aayush Kumar Yadav. All rights reserved.</p>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href=".well-known/security.txt" class="link-hover">Security disclosure</a>
+        <a href="#home" class="link-hover">Back to top &uarr;</a>
       </div>
     </div>
   </div>
-</section>
-</main>
-
-<footer class="text-center text-sm mu py-10">&copy; <span id="yr"></span> Aayush Kumar Yadav</footer>
+</footer>
+<button id="top-btn" class="glass btn top-btn" type="button" aria-label="Back to top" title="Back to top">&uarr;</button>
 <div id="toast" class="glass px-5 py-3 text-sm" role="status" aria-live="polite"></div>
-
-<script src='js/script.js' defer></script>
+<script src="js/script.js" defer></script>
 </body>
 </html>

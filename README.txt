@@ -1,17 +1,19 @@
 Aayush Kumar Yadav - Portfolio
 
-Project Structure:
-- index.html: Main HTML page structure
-- css/style.css: Custom CSS stylesheets, themes, and animations
-- js/script.js: Interactivity (typing effect, theme switch, certificates lightbox, filters, contact form)
-- assets/certificates/: Certificate images (Cisco, Aimaxa AI/ML, IBM Java, etc.)
-- Resume-Aayush.pdf: Resume file linked in hero section
+Responsive portfolio built with HTML, local CSS and vanilla JavaScript. No build step or external runtime assets are required.
 
-How to run:
-1. Open this folder in VS Code (File > Open Folder).
-2. Install the "Live Server" extension, right-click index.html, choose "Open with Live Server" (or open index.html directly in any browser).
-3. The "Download resume" button links directly to Resume-Aayush.pdf in this folder.
-4. To add or update certificates, edit the CERTS list in js/script.js (add image files to assets/certificates/).
-5. For direct contact-form delivery, paste a Formspree URL into FORM_ENDPOINT in js/script.js.
+Run locally:
+1. Open this folder in VS Code and use Live Server, or open index.html in a browser.
+2. The Download Resume button links to Resume-Aayush.pdf (latest 2-page PDF).
+3. Update page content in index.html, frameworks in FRAMEWORKS and certificates in CERTIFICATES inside js/script.js.
 
-Note: Requires an internet connection to load Tailwind CSS and Google Fonts (Space Grotesk & Inter).
+Highlights:
+- Dedicated Frameworks & Ecosystem section with smooth marquee and category filters.
+- Workshops & Training section under Journey.
+- Smooth scroll reveals, GPU-composited progress bar, mobile menu transitions, Back-to-Top button, and reduced-motion support.
+
+Security:
+- Strict self-hosted CSP (no inline scripts/styles, no external CDNs) and referrer policy are set in index.html.
+- DOM updates avoid unsafe sinks (no innerHTML/eval/inline handlers).
+- External links opened in a new tab use rel="noopener noreferrer".
+- .well-known/security.txt provides an RFC 9116 vulnerability disclosure contact with an Expires field.
